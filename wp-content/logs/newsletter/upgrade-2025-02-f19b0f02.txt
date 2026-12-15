@@ -1,0 +1,117 @@
+06-02-2025 14:22:28 - INFO  - 8.6.9 - 65,9 Mo/128 Mo -  > Start upgrade from 8.6.8
+06-02-2025 14:22:28 - INFO  - 8.6.9 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+06-02-2025 14:22:28 - INFO  - 8.6.9 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+06-02-2025 14:22:28 - INFO  - 8.6.9 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+06-02-2025 14:22:28 - INFO  - 8.6.9 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+06-02-2025 14:22:28 - INFO  - 8.6.9 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+06-02-2025 14:22:28 - INFO  - 8.6.9 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+06-02-2025 14:22:28 - INFO  - 8.6.9 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+06-02-2025 14:22:28 - INFO  - 8.6.9 - 70,8 Mo/128 Mo -  > Deleting settings backup newsletter_backup_8.6.0
+06-02-2025 14:22:28 - INFO  - 8.6.9 - 70,8 Mo/128 Mo -  > Backing up options of 8.6.8
+06-02-2025 14:22:28 - INFO  - 8.6.9 - 70,9 Mo/128 Mo -  > End
+07-02-2025 16:53:31 - INFO  - 8.7.0 - 65,9 Mo/128 Mo -  > Start upgrade from 8.6.9
+07-02-2025 16:53:31 - INFO  - 8.7.0 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+07-02-2025 16:53:31 - INFO  - 8.7.0 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+07-02-2025 16:53:31 - INFO  - 8.7.0 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+07-02-2025 16:53:31 - INFO  - 8.7.0 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+07-02-2025 16:53:31 - INFO  - 8.7.0 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+07-02-2025 16:53:31 - INFO  - 8.7.0 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+07-02-2025 16:53:31 - INFO  - 8.7.0 - 70,8 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+07-02-2025 16:53:31 - INFO  - 8.7.0 - 70,8 Mo/128 Mo -  > Deleting settings backup newsletter_backup_8.6.2
+07-02-2025 16:53:31 - INFO  - 8.7.0 - 70,8 Mo/128 Mo -  > Backing up options of 8.6.9
+07-02-2025 16:53:31 - INFO  - 8.7.0 - 70,9 Mo/128 Mo -  > End
+20-02-2025 14:43:00 - INFO  - 8.7.1 - 65,9 Mo/128 Mo -  > Start upgrade from 8.7.0
+20-02-2025 14:43:00 - INFO  - 8.7.1 - 70,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+20-02-2025 14:43:00 - INFO  - 8.7.1 - 70,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+20-02-2025 14:43:00 - INFO  - 8.7.1 - 70,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+20-02-2025 14:43:00 - INFO  - 8.7.1 - 70,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+20-02-2025 14:43:00 - INFO  - 8.7.1 - 70,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+20-02-2025 14:43:00 - INFO  - 8.7.1 - 70,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+20-02-2025 14:43:00 - INFO  - 8.7.1 - 70,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+20-02-2025 14:43:00 - INFO  - 8.7.1 - 70,9 Mo/128 Mo -  > Deleting settings backup newsletter_backup_8.6.3
+20-02-2025 14:43:00 - INFO  - 8.7.1 - 70,9 Mo/128 Mo -  > Backing up options of 8.7.0
+20-02-2025 14:43:00 - INFO  - 8.7.1 - 70,9 Mo/128 Mo -  > End

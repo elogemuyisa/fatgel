@@ -1,0 +1,10 @@
+02-03-2023 03:46:51 - ERROR - 7.5.9 - 41,9 Mo/128 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+05-03-2023 16:04:47 - ERROR - 7.5.9 - 42,7 Mo/128 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+09-03-2023 00:02:19 - ERROR - 7.5.9 - 41,9 Mo/128 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+12-03-2023 04:38:22 - ERROR - 7.5.9 - 42,7 Mo/128 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+15-03-2023 14:22:58 - ERROR - 7.5.9 - 42,7 Mo/128 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+18-03-2023 14:31:23 - ERROR - 7.5.9 - 42,7 Mo/128 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+21-03-2023 14:34:25 - ERROR - 7.5.9 - 42,7 Mo/128 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+24-03-2023 16:08:29 - ERROR - 7.5.9 - 42,7 Mo/128 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+28-03-2023 02:19:52 - ERROR - 7.5.9 - 42,7 Mo/128 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+31-03-2023 14:23:36 - ERROR - 7.5.9 - 43,4 Mo/128 Mo - [cron] > cURL error 7:  (http_request_failed) - 

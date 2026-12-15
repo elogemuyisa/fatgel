@@ -1,0 +1,1168 @@
+# Translation of Themes - Bam in French (France)
+# This file is distributed under the same license as the Themes - Bam package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2020-05-03 19:19:05+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.0-alpha.3\n"
+"Language: fr\n"
+"Project-Id-Version: Themes - Bam\n"
+
+#. Description of the theme
+#, gp-priority: high
+msgid "Bam WordPress theme is a great flexible theme for blogging sites. Even this is a free theme you will find most of the advanced theme customizer options that you may find only on premium themes like, typography options, header layout options, advanced color options, blog layout options, social media options, etc. Just install the theme and customize it as you like. Check the demo at: https://themezhut.com/demo/bam/"
+msgstr "Le thème WordPress Bam est un thème très flexible pour les sites de blogging. Même si ce thème est gratuit, vous y trouverez la plupart des options avancées de l’outil de personnalisation du thème que vous trouverez uniquement sur les thèmes premium, comme les options de typographie, de mise en page des en-têtes, de couleurs avancées, de mise en page du blog, de médias sociaux, etc. Il vous suffit d’installer le thème et de le personnaliser comme vous le souhaitez. Installez simplement le thème et personnalisez-le comme vous le souhaitez. Regardez la démo à l'adresse suivante : https://themezhut.com/demo/bam/"
+
+#. Theme Name of the theme
+#, gp-priority: high
+msgid "Bam"
+msgstr "Bam"
+
+#: inc/customizer/settings/pages.php:53
+msgid "Page Layout"
+msgstr "Mise en page des pages"
+
+#: inc/customizer/settings/pages.php:31
+msgid "Pages"
+msgstr "Pages"
+
+#: inc/customizer/section-pro/class-upsell-customize.php:77
+msgid "Get Bam Pro"
+msgstr "Obtenir Bam Pro"
+
+#: inc/customizer/section-pro/class-upsell-customize.php:76
+msgid "Ready for more?"
+msgstr "Prêt à aller plus loin ?"
+
+#: inc/theme-info-page.php:68
+msgid "Theme Preview"
+msgstr "Prévisualisation du thème"
+
+#: inc/theme-info-page.php:66
+msgid "Theme Demo"
+msgstr "Démo du thème"
+
+#: inc/theme-info-page.php:59
+msgid "Theme Details."
+msgstr "Détails du thème."
+
+#: inc/theme-info-page.php:57
+msgid "Theme Info"
+msgstr "Infos du thème"
+
+#: inc/theme-info-page.php:50
+msgid "Read the documentation."
+msgstr "Lire la documentation."
+
+#: inc/theme-info-page.php:48
+msgid "Theme Documentation"
+msgstr "Documentation du thème"
+
+#: inc/theme-info-page.php:41
+msgid "Go to customizer"
+msgstr "Aller à l’outil de personnalisation"
+
+#: inc/theme-info-page.php:39
+msgid "Theme Settings"
+msgstr "Réglages du thème"
+
+#: inc/theme-info-page.php:67
+msgid "See the theme preview of free version."
+msgstr "Voir la prévisualisation du thème de la version gratuite."
+
+#: inc/theme-info-page.php:58
+msgid "Know all the details about Bam theme."
+msgstr "Connaître tous les détails sur le thème Bam."
+
+#: inc/theme-info-page.php:49
+msgid "Need to learn all about Bam? Read the theme documentation carefully."
+msgstr "Besoin de tout savoir sur Bam ? Lisez attentivement la documentation sur le thème."
+
+#: inc/theme-info-page.php:40
+msgid "All the Bam theme settings are located at the customizer. Start customizing your website with customizer."
+msgstr "Tous les réglages du thème Bam se trouvent dans l’outil de personnalisation. Commencez à personnaliser votre site web avec l’outil de personnalisation."
+
+#: inc/theme-info-page.php:30
+msgid "Welcome to Bam WordPress Theme"
+msgstr "Bienvenue sur le thème WordPress Bam"
+
+#: inc/theme-info-page.php:16 inc/theme-info-page.php:18
+msgid "Bam Theme"
+msgstr "Thème Bam"
+
+#: comments.php:67
+msgid "Comments are closed."
+msgstr "Les commentaires sont fermés."
+
+#. translators: 1: comment count number, 2: title.
+#: comments.php:41
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "%1$s réflexion sur « %2$s »"
+msgstr[1] "%1$s réflexions sur « %2$s »"
+
+#. translators: 1: title.
+#: comments.php:35
+msgid "One thought on &ldquo;%1$s&rdquo;"
+msgstr "Une réflexion sur « %1$s »"
+
+#. translators: %s: author name
+#: partials/single/authorbox.php:13
+msgid "View all posts by %s &rarr;"
+msgstr "Voir tous les articles de %s &rarr;"
+
+#: inc/customizer/settings/topbar.php:283
+msgid "Colored"
+msgstr "Coloré"
+
+#: inc/customizer/settings/topbar.php:239
+msgid "Social"
+msgstr "Social"
+
+#: inc/customizer/settings/topbar.php:227
+msgid "Border Color"
+msgstr "Couleur de la bordure"
+
+#: inc/customizer/settings/typography.php:578
+msgid "Color"
+msgstr "Couleur"
+
+#: inc/customizer/settings/typography.php:544
+msgid "Line Height"
+msgstr "Hauteur de ligne"
+
+#: inc/customizer/settings/typography.php:515
+msgid "Font Size"
+msgstr "Taille de police"
+
+#: inc/customizer/settings/typography.php:465
+msgid "None"
+msgstr "Aucun"
+
+#: inc/customizer/settings/typography.php:464
+msgid "Lowercase"
+msgstr "Minuscules"
+
+#: inc/customizer/settings/typography.php:429
+msgid "Italic"
+msgstr "Italique"
+
+#: inc/customizer/settings/typography.php:428
+msgid "Normal"
+msgstr "Normal"
+
+#: inc/customizer/settings/typography.php:425
+msgid "Font Style"
+msgstr "Style de police"
+
+#: inc/customizer/custom-controls/fonts/class-fonts-control.php:26
+#: inc/customizer/settings/typography.php:387
+#: inc/customizer/settings/typography.php:427
+#: inc/customizer/settings/typography.php:461
+msgid "Default"
+msgstr "Par défaut"
+
+#: inc/customizer/settings/typography.php:355
+msgid "Font Family"
+msgstr "Famille de police"
+
+#: inc/customizer/settings/typography.php:292
+msgid "vietnamese"
+msgstr "vietnamien"
+
+#: inc/customizer/settings/typography.php:291
+msgid "greek-ext"
+msgstr "grec-ext"
+
+#: inc/customizer/settings/typography.php:290
+msgid "greek"
+msgstr "grec"
+
+#: inc/customizer/settings/typography.php:289
+msgid "cyrillic-ext"
+msgstr "cyrillique-ext"
+
+#: inc/customizer/settings/typography.php:288
+msgid "cyrillic"
+msgstr "cyrillique"
+
+#: inc/customizer/settings/typography.php:287
+msgid "latin-ext"
+msgstr "latine-ext"
+
+#: inc/customizer/settings/typography.php:286
+msgid "latin"
+msgstr "latin"
+
+#: inc/customizer/settings/typography.php:284
+msgid "Font Subsets"
+msgstr "Sous-ensembles de police"
+
+#: inc/customizer/settings/typography.php:212
+msgid "Typography"
+msgstr "Typographie"
+
+#: inc/customizer/settings/typography.php:183
+msgid "Widget Title"
+msgstr "Titre du widget"
+
+#: inc/class-bam-gutenberg.php:116 inc/customizer/settings/typography.php:171
+msgid "Page Title"
+msgstr "Titre de page"
+
+#: inc/customizer/settings/typography.php:100
+msgid "Logo"
+msgstr "Logo"
+
+#: inc/class-bam-gutenberg.php:80 inc/customizer/settings/typography.php:88
+msgid "Heading 4 (h4)"
+msgstr "Titre 4 (h4)"
+
+#: inc/class-bam-gutenberg.php:68 inc/customizer/settings/typography.php:76
+msgid "Heading 3 (h3)"
+msgstr "Titre 3 (h3)"
+
+#: inc/class-bam-gutenberg.php:56 inc/customizer/settings/typography.php:64
+msgid "Heading 2 (h2)"
+msgstr "Titre 2 (h2)"
+
+#: inc/class-bam-gutenberg.php:44 inc/customizer/settings/typography.php:52
+msgid "Heading 1 (h1)"
+msgstr "Titre 1 (h1)"
+
+#: inc/class-bam-gutenberg.php:34 inc/customizer/settings/typography.php:41
+msgid "All Headings"
+msgstr "Tous les titres"
+
+#: inc/customizer/settings/general.php:93
+msgid "Container Width (px)"
+msgstr "Largeur du conteneur (px)"
+
+#: inc/customizer/settings/general.php:30
+msgid "General Options"
+msgstr "Options générales"
+
+#: inc/customizer/settings/footer.php:192
+msgid "Footer Bottom"
+msgstr "Bas du pied de page"
+
+#: inc/customizer/settings/footer.php:66
+msgid "1"
+msgstr "1"
+
+#: inc/customizer/settings/footer.php:33
+msgid "Footer"
+msgstr "Pied de page"
+
+#: inc/customizer/settings/blog.php:625
+msgid "Related Posts Count"
+msgstr "Nombre d'articles relatifs"
+
+#: inc/customizer/settings/blog.php:604
+msgid "Tag"
+msgstr "Étiquette"
+
+#: inc/customizer/settings/blog.php:603
+msgid "Category"
+msgstr "Catégorie"
+
+#: inc/customizer/settings/blog.php:314
+msgid "Number"
+msgstr "Nombre"
+
+#: inc/customizer/settings/blog.php:312
+msgid "Blog Pagination Style"
+msgstr "Style de pagination du blog"
+
+#: inc/customizer/settings/blog.php:150
+msgid "No Content"
+msgstr "Aucun contenu"
+
+#: inc/customizer/settings/blog.php:149
+msgid "Full Content"
+msgstr "Contenu complet"
+
+#: inc/customizer/settings/blog.php:148
+msgid "Excerpt"
+msgstr "Extrait"
+
+#: inc/customizer/settings/blog.php:146
+msgid "Content Type"
+msgstr "Type de contenu"
+
+#: inc/customizer/settings/blog.php:124
+msgid "6"
+msgstr "6"
+
+#: inc/customizer/settings/blog.php:123
+msgid "5"
+msgstr "5"
+
+#: inc/customizer/settings/blog.php:122 inc/customizer/settings/footer.php:69
+msgid "4"
+msgstr "4"
+
+#: inc/customizer/settings/blog.php:121 inc/customizer/settings/footer.php:68
+msgid "3"
+msgstr "3"
+
+#: inc/customizer/settings/blog.php:120 inc/customizer/settings/footer.php:67
+msgid "2"
+msgstr "2"
+
+#: inc/customizer/settings/blog.php:118
+msgid "Grid Columns"
+msgstr "Colonnes de grille"
+
+#: inc/customizer/settings/blog.php:93
+msgid "Blog Style"
+msgstr "Style du blog"
+
+#: inc/customizer/settings/blog.php:66
+msgid "Blog Layout"
+msgstr "Mise en page du blog"
+
+#: inc/customizer/settings/blog.php:34
+msgid "Blog"
+msgstr "Blog"
+
+#: inc/customizer/settings/header.php:748
+msgid "Dropdown Link Color"
+msgstr "Couleur du lien du menu déroulant"
+
+#: inc/customizer/settings/header.php:726
+msgid "Dropdown Menu Background Color"
+msgstr "Couleur d’arrière-plan du menu déroulant"
+
+#: inc/customizer/settings/header.php:587
+#: inc/customizer/settings/header.php:611
+msgid "Menu Background Color"
+msgstr "Couleur d’arrière-plan du menu"
+
+#: inc/customizer/settings/header.php:490
+msgid "Menu Width"
+msgstr "Largeur du menu"
+
+#: inc/customizer/settings/header.php:469 partials/header/nav.php:45
+msgid "Menu"
+msgstr "Menu"
+
+#: inc/customizer/settings/header.php:456
+msgid "Border Bottom Color"
+msgstr "Couleur de bordure inférieure"
+
+#: inc/customizer/settings/header.php:274
+msgid "After Menu"
+msgstr "Après le menu"
+
+#: inc/customizer/settings/header.php:225
+msgid "Logo Alignment"
+msgstr "Alignement du logo"
+
+#: inc/customizer/settings/header.php:177
+msgid "Header Width"
+msgstr "Largeur de l’en-tête"
+
+#: inc/customizer/settings/header.php:156
+msgid "Horizontal Style"
+msgstr "Style horizontal"
+
+#: inc/customizer/settings/header.php:155
+msgid "Default Style"
+msgstr "Style par défaut"
+
+#: inc/customizer/settings/header.php:125
+msgid "Logo Max Height (px)"
+msgstr "Hauteur maximale du logo (px)"
+
+#: inc/customizer/settings/header.php:42 inc/customizer/settings/topbar.php:42
+#: inc/customizer/settings/typography.php:222
+msgid "General"
+msgstr "Général"
+
+#: inc/customizer/settings/header.php:32
+msgid "Header"
+msgstr "En-tête"
+
+#: inc/customizer/settings/colors.php:325
+msgid "Button Text Color"
+msgstr "Couleur du texte du bouton"
+
+#: inc/widgets/class-tabs-widget.php:169
+msgid "No comments found."
+msgstr "Aucun commentaire trouvé."
+
+#: inc/class-meta-boxes.php:124
+msgid "Default Layout"
+msgstr "Mise en page par défaut"
+
+#: inc/class-meta-boxes.php:38
+msgid "Select Layout"
+msgstr "Sélectionnez la mise en page"
+
+#: inc/helpers.php:294
+msgid "Email"
+msgstr "E-mail"
+
+#: inc/helpers.php:274
+msgid "RSS"
+msgstr "RSS"
+
+#: inc/helpers.php:270
+msgid "Trip Advisor"
+msgstr "Trip Advisor"
+
+#: inc/helpers.php:266
+msgid "Yelp"
+msgstr "Yelp"
+
+#: inc/helpers.php:262
+msgid "Vine"
+msgstr "Vine"
+
+#: inc/helpers.php:258
+msgid "Vimeo"
+msgstr "Vimeo"
+
+#: inc/helpers.php:254
+msgid "Flickr"
+msgstr "Flickr"
+
+#: inc/helpers.php:250
+msgid "Github"
+msgstr "Github"
+
+#: inc/helpers.php:246
+msgid "Tumblr"
+msgstr "Tumblr"
+
+#: inc/helpers.php:242
+msgid "VK"
+msgstr "VK"
+
+#: inc/helpers.php:238
+msgid "Dribbble"
+msgstr "Dribbble"
+
+#: inc/helpers.php:234
+msgid "Skype"
+msgstr "Skype"
+
+#: inc/helpers.php:230
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#: inc/helpers.php:226
+msgid "Instagram"
+msgstr "Instagram"
+
+#: inc/helpers.php:222
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#: inc/helpers.php:218
+msgid "Twitter"
+msgstr "Twitter"
+
+#: inc/helpers.php:214
+msgid "Youtube"
+msgstr "YouTube"
+
+#: inc/helpers.php:210
+msgid "Facebook"
+msgstr "Facebook"
+
+#: single.php:36
+msgid "Previous Post"
+msgstr "Publication précédente"
+
+#: single.php:33
+msgid "Next Post"
+msgstr "Publication suivante"
+
+#: 404.php:23
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "Oups ! Cette page est introuvable."
+
+#: functions.php:229
+msgid "Footer 4"
+msgstr "Pied de page 4"
+
+#: functions.php:220
+msgid "Footer 3"
+msgstr "Pied de page 3"
+
+#: functions.php:211
+msgid "Footer 2"
+msgstr "Pied de page 2"
+
+#: functions.php:202
+msgid "Footer 1"
+msgstr "Pied de page 1"
+
+#: functions.php:186 functions.php:195 functions.php:204 functions.php:213
+#: functions.php:222 functions.php:231
+msgid "Add widgets here."
+msgstr "Ajoutez des widgets ici."
+
+#: functions.php:184
+msgid "Sidebar"
+msgstr "Colonne latérale"
+
+#: inc/customizer/settings/social.php:50
+msgid "Open social link in new Window?"
+msgstr "Ouvrir les liens sociaux dans une nouvelle fenêtre ?"
+
+#: inc/customizer/settings/topbar.php:333
+#: inc/customizer/settings/topbar.php:381
+#: inc/customizer/settings/topbar.php:405
+msgid "Social Links Color: Hover"
+msgstr "Couleur des liens sociaux : au survol"
+
+#: inc/customizer/settings/topbar.php:281
+msgid "Social Link Style"
+msgstr "Style des liens sociaux"
+
+#: inc/customizer/settings/topbar.php:261
+msgid "Display Social Media Icons"
+msgstr "Afficher les icônes des médias sociaux"
+
+#: inc/customizer/settings/typography.php:516
+msgid "You can add: px-em-rem"
+msgstr "Vous pouvez ajouter : px-em-rem"
+
+#: inc/customizer/settings/typography.php:396
+msgid "Black: 900"
+msgstr "Noir : 900"
+
+#: inc/customizer/settings/typography.php:393
+msgid "Semi Bold: 600"
+msgstr "Semi-gras : 600"
+
+#: inc/customizer/settings/typography.php:390
+msgid "Light: 300"
+msgstr "Léger : 300"
+
+#: inc/customizer/settings/typography.php:389
+msgid "Extra Light: 200"
+msgstr "Très léger : 200"
+
+#: inc/customizer/settings/typography.php:388
+msgid "Thin: 100"
+msgstr "Fin : 100"
+
+#: inc/class-bam-gutenberg.php:104 inc/customizer/settings/typography.php:159
+msgid "Single Post Content"
+msgstr "Contenu de publication unique"
+
+#: inc/class-bam-gutenberg.php:92 inc/customizer/settings/typography.php:147
+msgid "Single Post Entry Title"
+msgstr "Titre d’entrée de publication unique"
+
+#: inc/customizer/settings/typography.php:123
+msgid "Main Menu ( Drop Down )"
+msgstr "Menu principal (menu déroulant)"
+
+#: inc/customizer/settings/general.php:161
+msgid "Sidebar Width (%)"
+msgstr "Largeur de la colonne latérale (%)"
+
+#: inc/customizer/settings/general.php:116
+msgid "Boxed Width (px)"
+msgstr "Largeur de la boîte (px)"
+
+#: inc/customizer/settings/general.php:75
+msgid "Single Container"
+msgstr "Conteneur unique"
+
+#: inc/customizer/settings/footer.php:303
+msgid "Link Color:Hover"
+msgstr "Couleur du lien : au survol"
+
+#: inc/customizer/settings/footer.php:181
+msgid "Widget Area Link Color:Hover"
+msgstr "Couleur des liens de la zone de widgets : au survol"
+
+#: inc/customizer/settings/footer.php:158
+msgid "Widget Area Link Color"
+msgstr "Couleur des liens de la zone de widgets"
+
+#: inc/customizer/settings/footer.php:135
+msgid "Widget Area Text Color"
+msgstr "Couleur du texte de la zone de widgets"
+
+#: inc/customizer/settings/footer.php:90
+msgid "Footer widget area fullwidth?"
+msgstr "Zone de widget du pied de page en pleine largeur ?"
+
+#: inc/customizer/settings/blog.php:561
+msgid "Display Author Details Box"
+msgstr "Afficher la boîte de détails de l’auteur"
+
+#: inc/customizer/settings/blog.php:521
+msgid "Display Tags List"
+msgstr "Afficher la liste des étiquettes"
+
+#: inc/customizer/settings/blog.php:398
+msgid "Before Post Title"
+msgstr "Avant le titre de la publication"
+
+#: inc/customizer/settings/blog.php:396
+msgid "Post Thumbnail Location"
+msgstr "Emplacement de la miniature de la publication"
+
+#: inc/customizer/settings/blog.php:292 inc/customizer/settings/blog.php:501
+msgid "Display Comments Link"
+msgstr "Afficher le lien des commentaires"
+
+#: inc/customizer/settings/blog.php:251 inc/customizer/settings/blog.php:460
+msgid "Display Author Image Icon"
+msgstr "Afficher l’icône de l’image de l’auteur"
+
+#: inc/customizer/settings/blog.php:211 inc/customizer/settings/blog.php:420
+msgid "Display Cateogry List"
+msgstr "Afficher la liste des catégories"
+
+#: inc/customizer/settings/blog.php:191
+msgid "Display Read More Button"
+msgstr "Affiche le bouton « Lire la suite »"
+
+#: inc/customizer/settings/header.php:814
+msgid "Dropdown Link Background Color: Hover"
+msgstr "Couleur de l’arrière-plan du lien déroulant : au survol"
+
+#: inc/customizer/settings/header.php:792
+msgid "Dropdown Link Background Color"
+msgstr "Couleur de l’arrière-plan du lien déroulant"
+
+#: inc/customizer/settings/header.php:701
+msgid "Link Background Color: Hover"
+msgstr "Couleur de l’arrière-plan du lien : au survol"
+
+#: inc/customizer/settings/header.php:565
+msgid "Display Search Box."
+msgstr "Afficher la boîte de recherche."
+
+#: inc/customizer/settings/header.php:511
+msgid "Menu Height (px)"
+msgstr "Hauteur du menu (px)"
+
+#: inc/customizer/settings/header.php:364
+#: inc/customizer/settings/header.php:386
+msgid "Default: 0px"
+msgstr "Par défaut : 0 px"
+
+#: inc/customizer/settings/header.php:341
+#: inc/customizer/settings/header.php:385
+msgid "Header Padding Bottom (px)"
+msgstr "Marge interne inférieure de l’en-tête (px)"
+
+#: inc/customizer/settings/header.php:320
+#: inc/customizer/settings/header.php:342
+msgid "Default: 28px"
+msgstr "Par défaut : 28 px"
+
+#: inc/customizer/settings/header.php:319
+#: inc/customizer/settings/header.php:363
+msgid "Header Padding Top (px)"
+msgstr "Marge interne supérieure d’en-tête (px)"
+
+#: inc/customizer/settings/header.php:298
+msgid "Link header image to homepage."
+msgstr "Lier l’image de l’en-tête à la page d’accueil."
+
+#: inc/customizer/settings/header.php:276
+msgid "Display as Header Background"
+msgstr "Afficher comme arrière-plan de l’en-tête"
+
+#: inc/customizer/settings/header.php:275
+msgid "Before Site Title"
+msgstr "Avant le titre du site"
+
+#: inc/customizer/settings/header.php:271
+msgid "Header Image Location"
+msgstr "Emplacement de l’image d’en-tête"
+
+#: inc/customizer/settings/header.php:197
+msgid "Header Height (px)"
+msgstr "Hauteur de l’en-tête (px)"
+
+#: inc/customizer/settings/header.php:80
+msgid "Logo Max Width (px)"
+msgstr "Largeur maximale du logo (px)"
+
+#: inc/customizer/settings/colors.php:371
+msgid "Button Text Color: Hover"
+msgstr "Couleur de texte de bouton : au survol"
+
+#: inc/customizer/settings/colors.php:348
+msgid "Button Background Color: Hover"
+msgstr "Couleur de l’arrière-plan du bouton : au survol"
+
+#: inc/customizer/settings/colors.php:279
+msgid "Article Meta Data Color: Hover"
+msgstr "Couleur des métadonnées de la publication : au survol"
+
+#: inc/customizer/settings/colors.php:256
+msgid "Article Meta Data Color"
+msgstr "Couleur des métadonnées de la publication"
+
+#: inc/customizer/settings/colors.php:233
+msgid "Article Link Color: Hover"
+msgstr "Couleur des liens d’article : au survol"
+
+#: inc/customizer/settings/colors.php:210
+msgid "Article Link Color"
+msgstr "Couleur des liens d’article"
+
+#: inc/widgets/class-tabs-widget.php:15
+msgid "Displays popular posts, recent posts comments, tags in a tabbed pane."
+msgstr "Affiche les publications populaires, les commentaires des publications récentes, les étiquettes dans un panneau à onglets."
+
+#: inc/widgets/class-tabs-widget.php:14
+msgid "Bam: Popular, Recent, Tags, Comments"
+msgstr "Bam : populaire, récent, étiquettes, commentaires"
+
+#: inc/widgets/class-sidebar-posts.php:15
+msgid "Displays latest posts or posts from a choosen category.Use this widget in the main sidebars."
+msgstr "Affiche les dernières publications ou les publications d’une catégorie choisie. Utilisez ce widget dans les colonnes latérales principales."
+
+#: inc/widgets/class-sidebar-posts.php:14
+msgid "Bam: Sidebar Posts"
+msgstr "Bam : colonne latérale des publications"
+
+#: inc/class-meta-boxes.php:136
+msgid "Full Width Content Centered."
+msgstr "Contenu centré pleine largeur."
+
+#. translators: 1: Year 2: Site URL.
+#: footer.php:79
+msgid "Copyright &#169; %1$s %2$s."
+msgstr "Copyright &#169; %1$s %2$s."
+
+#: partials/content-none.php:44
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Il semblerait que nous ne pouvons trouver ce que vous cherchez. Une recherche pourrait vous être utile."
+
+#: partials/content-none.php:37
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Désolé, mais rien ne correspond à vos termes de recherche. Veuillez réessayer avec d’autres mots-clés."
+
+#: partials/content-none.php:14
+msgid "Nothing Found"
+msgstr "Aucun résultat"
+
+#: partials/content.php:58
+msgid "Read More"
+msgstr "Lire plus"
+
+#: partials/single/related-posts.php:44
+msgid "You might also like"
+msgstr "Vous pourriez aussi aimer"
+
+#: partials/content-page.php:26 partials/single/content.php:64
+msgid "Pages:"
+msgstr "Pages :"
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: partials/single/content.php:53
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr "Poursuivre la lecture <span class=\"screen-reader-text\">  « %s » </span>"
+
+#. translators: 1: link to WP admin new post page.
+#: partials/content-none.php:24
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "Prêt à publier votre premier article ? <a href=\"%1$s\">Commencez ici</a>."
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: inc/template-tags.php:147 partials/content-page.php:41
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr "Modifier <span class=\"screen-reader-text\">%s</span>"
+
+#: inc/template-tags.php:114
+msgid "Tagged"
+msgstr "Étiquetté"
+
+#. translators: used between list items, there is a space after the comma
+#: inc/template-tags.php:92
+msgid " / "
+msgstr " / "
+
+#. translators: %s: post author.
+#: inc/template-tags.php:55
+msgctxt "post author"
+msgid "by %s"
+msgstr "par %s"
+
+#: inc/customizer/custom-controls/fonts/class-fonts-control.php:50
+#: inc/customizer/custom-controls/fonts/fonts.php:858
+msgid "Google Fonts"
+msgstr "Polices Google"
+
+#: inc/customizer/custom-controls/fonts/class-fonts-control.php:39
+#: inc/customizer/custom-controls/fonts/fonts.php:856
+msgid "Standard Fonts"
+msgstr "Polices standards"
+
+#: inc/customizer/settings/topbar.php:309
+#: inc/customizer/settings/topbar.php:357
+msgid "Social Links Color"
+msgstr "Couleurs des liens sociaux"
+
+#: inc/customizer/settings/topbar.php:285
+msgid "Light"
+msgstr "Clair"
+
+#: inc/customizer/settings/topbar.php:284
+msgid "Dark"
+msgstr "Sombre"
+
+#: inc/customizer/settings/topbar.php:83
+msgid "Top Bar Width"
+msgstr "Largeur de la barre supérieure"
+
+#: inc/customizer/settings/topbar.php:63
+msgid "Display Top Bar"
+msgstr "Afficher la barre supérieure"
+
+#: inc/customizer/settings/topbar.php:32
+msgid "Top Bar"
+msgstr "Barre supérieure"
+
+#: inc/customizer/settings/typography.php:463
+msgid "Capitalize"
+msgstr "Mettre en majuscules"
+
+#: inc/customizer/settings/typography.php:462
+msgid "Uppercase"
+msgstr "Majuscules"
+
+#: inc/customizer/settings/typography.php:459
+msgid "Text Transform"
+msgstr "Transformation du texte"
+
+#: inc/customizer/settings/typography.php:395
+msgid "Extra Bold: 800"
+msgstr "Très gras : 800"
+
+#: inc/customizer/settings/typography.php:394
+msgid "Bold: 700"
+msgstr "Gras : 700"
+
+#: inc/customizer/settings/typography.php:392
+msgid "Medium: 500"
+msgstr "Moyen : 500"
+
+#: inc/customizer/settings/typography.php:391
+msgid "Normal: 400"
+msgstr "Normal : 400"
+
+#: inc/customizer/settings/typography.php:385
+msgid "Font Weight"
+msgstr "Graisse de la police"
+
+#: inc/customizer/settings/typography.php:243
+msgid "Disable Google Fonts"
+msgstr "Désactiver les polices Google"
+
+#: inc/customizer/settings/typography.php:135
+msgid "Blog Entry Title"
+msgstr "Titre d’entrée de blog"
+
+#: inc/class-bam-gutenberg.php:21 inc/customizer/settings/typography.php:28
+msgid "Body"
+msgstr "Corps"
+
+#: inc/customizer/settings/general.php:139
+msgid "Content Width (%)"
+msgstr "Largeur du contenu (%)"
+
+#: inc/customizer/settings/general.php:76
+msgid "Separate Containers"
+msgstr "Séparer les conteneurs"
+
+#: inc/customizer/settings/general.php:73
+msgid "Content Layout"
+msgstr "Mise en page du contenu"
+
+#: inc/customizer/settings/general.php:52
+msgid "Boxed"
+msgstr "Encadré"
+
+#: inc/customizer/settings/general.php:51
+msgid "Wide"
+msgstr "Large"
+
+#: inc/customizer/settings/general.php:49
+msgid "Site Layout"
+msgstr "Mise en page du site"
+
+#: inc/customizer/settings/footer.php:257
+#: inc/customizer/settings/topbar.php:155
+msgid "Text Color"
+msgstr "Couleur du texte"
+
+#: inc/customizer/settings/footer.php:212
+msgid "Copyright Text"
+msgstr "Texte du Copyright"
+
+#: inc/customizer/settings/footer.php:112
+msgid "Widget Area Background Color"
+msgstr "Couleur d’arrière-plan de la zone de widget"
+
+#: inc/customizer/settings/footer.php:64
+msgid "Widget Columns"
+msgstr "Colonnes de widgets"
+
+#: inc/customizer/settings/footer.php:43
+msgid "Footer Widgets"
+msgstr "Widgets de pied de page"
+
+#: inc/customizer/settings/blog.php:601
+msgid "Related Posts Taxonomy"
+msgstr "Taxonomie des publications similaires"
+
+#: inc/customizer/settings/blog.php:581
+msgid "Display Related Posts"
+msgstr "Afficher les publications similaires"
+
+#: inc/customizer/settings/blog.php:541
+msgid "Display Post Navigation"
+msgstr "Afficher la navigation de publication"
+
+#: inc/customizer/settings/blog.php:399
+msgid "After Post Title"
+msgstr "Après le titre de la publication"
+
+#: inc/customizer/settings/blog.php:376
+msgid "Display Featured Image"
+msgstr "Afficher l’image mise en avant"
+
+#: inc/customizer/settings/blog.php:349
+msgid "Single Post Layout"
+msgstr "Mise en page des publications uniques"
+
+#: inc/customizer/settings/blog.php:327
+msgid "Single Post"
+msgstr "Publication unique"
+
+#: inc/customizer/settings/blog.php:315
+msgid "Next/Prev"
+msgstr "Préc/suiv"
+
+#: inc/customizer/settings/blog.php:272 inc/customizer/settings/blog.php:481
+#: inc/customizer/settings/topbar.php:108
+msgid "Display Date"
+msgstr "Afficher la date"
+
+#: inc/customizer/settings/blog.php:231 inc/customizer/settings/blog.php:440
+msgid "Display Author"
+msgstr "Afficher l’auteur"
+
+#: inc/customizer/settings/blog.php:171
+msgid "Excerpt Length"
+msgstr "Longueur de l'extrait"
+
+#: inc/customizer/settings/blog.php:97
+msgid "Large Posts"
+msgstr "Grandes publications"
+
+#: inc/customizer/settings/blog.php:96
+msgid "List Posts"
+msgstr "Liste de publications"
+
+#: inc/customizer/settings/blog.php:95
+msgid "Grid Posts"
+msgstr "Grille de publications"
+
+#: inc/customizer/settings/blog.php:44
+msgid "Blog Entries"
+msgstr "Entrées du blog"
+
+#: inc/customizer/settings/header.php:770
+msgid "Dropdown Link Color: Hover"
+msgstr "Couleur du lien du menu déroulant : au survol"
+
+#: inc/customizer/settings/header.php:679
+msgid "Link Background Color"
+msgstr "Couleur de l’arrière-plan du lien"
+
+#: inc/customizer/settings/header.php:657
+#: inc/customizer/settings/topbar.php:203
+msgid "Link Color: Hover"
+msgstr "Couleur de lien : au survol"
+
+#: inc/customizer/settings/footer.php:280
+#: inc/customizer/settings/header.php:635
+#: inc/customizer/settings/topbar.php:179
+msgid "Link Color"
+msgstr "Couleur de lien"
+
+#: inc/customizer/settings/header.php:539
+msgid "Menu Align"
+msgstr "Alignement du menu"
+
+#: inc/customizer/settings/header.php:409
+#: inc/customizer/settings/header.php:433
+msgid "Header Background Color"
+msgstr "Couleur de l’arrière-plan de l’en-tête"
+
+#: inc/customizer/settings/header.php:273
+msgid "Before Menu"
+msgstr "Avant le menu"
+
+#: inc/customizer/settings/header.php:251
+msgid "Header Border Bottom"
+msgstr "Bordure inférieure de l’en-tête"
+
+#: inc/customizer/settings/header.php:229
+#: inc/customizer/settings/header.php:543
+msgid "Right"
+msgstr "À droite"
+
+#: inc/customizer/settings/header.php:228
+#: inc/customizer/settings/header.php:542
+msgid "Center"
+msgstr "Au centre"
+
+#: inc/customizer/settings/header.php:227
+#: inc/customizer/settings/header.php:541
+msgid "Left"
+msgstr "À gauche"
+
+#: inc/customizer/settings/header.php:179
+#: inc/customizer/settings/header.php:492 inc/customizer/settings/topbar.php:85
+msgid "Contained"
+msgstr "Contenu"
+
+#: inc/customizer/settings/header.php:153
+msgid "Header Style"
+msgstr "Style de l’en-tête"
+
+#: inc/customizer/settings/colors.php:302
+msgid "Button Background Color"
+msgstr "Couleur de l’arrière-plan du bouton"
+
+#: inc/customizer/settings/colors.php:186
+msgid "Content Background Color"
+msgstr "Couleur de l’arrière-plan du contenu"
+
+#: inc/customizer/settings/colors.php:162
+#: inc/customizer/settings/footer.php:234
+#: inc/customizer/settings/topbar.php:131
+msgid "Background Color"
+msgstr "Couleur de l’arrière-plan"
+
+#: inc/customizer/settings/colors.php:90 inc/customizer/settings/colors.php:138
+msgid "Outer Background Color"
+msgstr "Couleur de l’arrière-plan externe"
+
+#: inc/customizer/settings/colors.php:66 inc/customizer/settings/colors.php:114
+msgid "Inner Background Color"
+msgstr "Couleur d’arrière-plan interne"
+
+#: inc/customizer/settings/colors.php:43
+msgid "Theme Primary Color"
+msgstr "Couleur principale du thème"
+
+#: inc/widgets/class-tabs-widget.php:183
+msgid "No tags created."
+msgstr "Aucune étiquette créée."
+
+#: inc/widgets/class-tabs-widget.php:36
+msgid "Number of comments:"
+msgstr "Nombre de commentaires :"
+
+#: inc/widgets/class-tabs-widget.php:32
+msgid "Number of popular posts:"
+msgstr "Nombre de publications populaires :"
+
+#: inc/widgets/class-sidebar-posts.php:52
+msgid "Ignore sticky posts."
+msgstr "Ignorer les publications épinglées."
+
+#: inc/widgets/class-sidebar-posts.php:47
+msgid "Number of posts:"
+msgstr "Nombre de publications :"
+
+#: inc/widgets/class-sidebar-posts.php:43
+msgid "Select a post category"
+msgstr "Sélectionnez une catégorie de publication"
+
+#: inc/widgets/class-sidebar-posts.php:39
+msgid "Title:"
+msgstr "Titre :"
+
+#: inc/widgets/class-sidebar-posts.php:29
+msgid "Latest Posts"
+msgstr "Derniers articles"
+
+#: inc/class-meta-boxes.php:133 inc/customizer/settings/header.php:180
+#: inc/customizer/settings/header.php:493 inc/customizer/settings/topbar.php:86
+msgid "Full Width"
+msgstr "Pleine largeur"
+
+#: inc/class-meta-boxes.php:130
+msgid "Left Sidebar"
+msgstr "Colonne latérale gauche"
+
+#: inc/class-meta-boxes.php:127
+msgid "Right Sidebar"
+msgstr "Colonne latérale droite"
+
+#: functions.php:131
+msgid "Top Bar Menu"
+msgstr "Menu de la barre supérieure"
+
+#: functions.php:130 inc/customizer/settings/typography.php:112
+msgid "Main Menu"
+msgstr "Menu principal"
+
+#: header.php:34
+msgid "Skip to content"
+msgstr "Passer au contenu"
+
+#: single.php:37
+msgid "Previous post:"
+msgstr "Publication précédente :"
+
+#: single.php:34
+msgid "Next post:"
+msgstr "Publication suivante :"
+
+#: 404.php:27
+msgid "It looks like nothing was found at this location."
+msgstr "Il semble que rien n’a été trouvé à cet emplacement."
+
+#. translators: %s: search query.
+#: search.php:38
+msgid "Search Results for: %s"
+msgstr "Résultats de recherche pour : %s"
+
+#. translators: 1: WordPress 2: Theme Author.
+#: footer.php:85
+msgid "Powered by %1$s and %2$s."
+msgstr "Alimenté par %1$s et %2$s."
+
+#: functions.php:193
+msgid "Header Sidebar"
+msgstr "Colonne latérale d’en-tête"
+
+#. Author URI of the theme
+#, gp-priority: low
+msgid "https://themezhut.com/"
+msgstr "https://themezhut.com/"
+
+#. Author of the theme
+#, gp-priority: low
+msgid "ThemezHut"
+msgstr "ThemezHut"
+
+#. Theme URI of the theme
+#, gp-priority: low
+msgid "https://themezhut.com/themes/bam/"
+msgstr "https://themezhut.com/themes/bam/"

@@ -1,0 +1,38 @@
+02-12-2024 15:18:25 - INFO  - 8.6.4 - 64,8 Mo/128 Mo -  > Start upgrade from 8.6.3
+02-12-2024 15:18:25 - INFO  - 8.6.4 - 69,7 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+02-12-2024 15:18:25 - INFO  - 8.6.4 - 69,7 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+02-12-2024 15:18:25 - INFO  - 8.6.4 - 69,7 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+02-12-2024 15:18:25 - INFO  - 8.6.4 - 69,7 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+02-12-2024 15:18:25 - INFO  - 8.6.4 - 69,7 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+02-12-2024 15:18:25 - INFO  - 8.6.4 - 69,7 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+02-12-2024 15:18:25 - INFO  - 8.6.4 - 69,7 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+02-12-2024 15:18:25 - INFO  - 8.6.4 - 69,7 Mo/128 Mo -  > Backing up options of 8.6.3
+02-12-2024 15:18:25 - INFO  - 8.6.4 - 69,8 Mo/128 Mo -  > End

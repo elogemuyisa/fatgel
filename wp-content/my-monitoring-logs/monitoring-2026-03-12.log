@@ -1,0 +1,108 @@
+[2026-03-12 01:24:40] [INFO] Начало сбора данных
+[2026-03-12 01:24:43] [INFO] Начало отправки данных | Context: {"api_url":"https:\/\/api.jsonbin.io\/v3\/b\/6915e0ffd0ea881f40e6195d"}
+[2026-03-12 01:24:44] [INFO] Данные успешно отправлены | Context: {"attempt":1,"execution_time_ms":314.9,"response_code":200}
+[2026-03-12 01:24:44] [INFO] Данные успешно отправлены | Context: {"execution_time_ms":4104.65,"response_code":200}
+[2026-03-12 02:10:42] [INFO] Начало сбора данных
+[2026-03-12 03:32:27] [INFO] Начало сбора данных
+[2026-03-12 03:32:29] [INFO] Начало отправки данных | Context: {"api_url":"https:\/\/api.jsonbin.io\/v3\/b\/6915e0ffd0ea881f40e6195d"}
+[2026-03-12 03:32:30] [INFO] Данные успешно отправлены | Context: {"attempt":1,"execution_time_ms":426.6,"response_code":200}
+[2026-03-12 03:32:30] [INFO] Данные успешно отправлены | Context: {"execution_time_ms":2501.52,"response_code":200}
+[2026-03-12 04:19:47] [INFO] Начало сбора данных
+[2026-03-12 05:07:54] [INFO] Начало сбора данных
+[2026-03-12 06:06:23] [INFO] Начало сбора данных
+[2026-03-12 07:18:22] [INFO] Начало сбора данных
+[2026-03-12 08:11:27] [INFO] Начало сбора данных
+[2026-03-12 09:05:03] [INFO] Начало сбора данных
+[2026-03-12 10:09:18] [INFO] Начало сбора данных
+[2026-03-12 11:06:42] [INFO] Начало сбора данных
+[2026-03-12 12:07:09] [INFO] Начало сбора данных
+[2026-03-12 13:05:45] [INFO] Начало сбора данных
+[2026-03-12 14:34:48] [INFO] Начало сбора данных
+[2026-03-12 15:23:34] [INFO] Начало сбора данных
+[2026-03-12 15:23:38] [INFO] Начало отправки данных | Context: {"api_url":"https:\/\/api.jsonbin.io\/v3\/b\/6915e0ffd0ea881f40e6195d"}
+[2026-03-12 15:23:38] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 15:23:38] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 15:23:38] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":437.13,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 15:23:38] [ERROR] Ошибка отправки данных | Context: {"message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","execution_time_ms":4866.58,"response_code":403}
+[2026-03-12 15:49:21] [INFO] Начало повторной отправки из очереди | Context: {"queue_size":2}
+[2026-03-12 15:49:22] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 15:49:22] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 15:49:22] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":519.73,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 15:49:22] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 15:49:22] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 15:49:22] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":471.05,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 15:49:22] [INFO] Очередь обновлена | Context: {"remaining_items":2}
+[2026-03-12 16:03:09] [INFO] Начало повторной отправки из очереди | Context: {"queue_size":2}
+[2026-03-12 16:03:10] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 16:03:10] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:03:10] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":378.39,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:03:10] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 16:03:10] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:03:10] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":459.46,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:03:10] [INFO] Очередь обновлена | Context: {"remaining_items":2}
+[2026-03-12 16:26:15] [INFO] Начало повторной отправки из очереди | Context: {"queue_size":2}
+[2026-03-12 16:26:15] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 16:26:15] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:26:15] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":465.45,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:26:16] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 16:26:16] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:26:16] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":457.5,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:26:16] [INFO] Очередь обновлена | Context: {"remaining_items":2}
+[2026-03-12 16:26:16] [INFO] Начало сбора данных
+[2026-03-12 16:37:51] [INFO] Начало повторной отправки из очереди | Context: {"queue_size":2}
+[2026-03-12 16:37:52] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 16:37:52] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:37:52] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":556.41,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:37:52] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 16:37:52] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:37:52] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":495.64,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:37:52] [INFO] Очередь обновлена | Context: {"remaining_items":2}
+[2026-03-12 16:45:58] [INFO] Начало повторной отправки из очереди | Context: {"queue_size":2}
+[2026-03-12 16:45:58] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 16:45:58] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:45:58] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":514.12,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:45:59] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 16:45:59] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:45:59] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":484.09,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:45:59] [INFO] Очередь обновлена | Context: {"remaining_items":2}
+[2026-03-12 16:55:27] [INFO] Начало повторной отправки из очереди | Context: {"queue_size":2}
+[2026-03-12 16:55:27] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 16:55:27] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:55:27] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":339.4,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:55:28] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 16:55:28] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:55:28] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":502.5,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 16:55:28] [INFO] Очередь обновлена | Context: {"remaining_items":2}
+[2026-03-12 17:03:40] [INFO] Начало повторной отправки из очереди | Context: {"queue_size":2}
+[2026-03-12 17:03:40] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 17:03:40] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 17:03:40] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":536.33,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 17:03:41] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 17:03:41] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 17:03:41] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":499.18,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 17:03:41] [INFO] Очередь обновлена | Context: {"remaining_items":2}
+[2026-03-12 17:13:38] [INFO] Начало сбора данных
+[2026-03-12 17:20:20] [INFO] Начало повторной отправки из очереди | Context: {"queue_size":2}
+[2026-03-12 17:20:20] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 17:20:20] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 17:20:20] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":360.05,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 17:20:21] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 17:20:21] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 17:20:21] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":459.4,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 17:20:21] [INFO] Очередь обновлена | Context: {"remaining_items":2}
+[2026-03-12 17:50:07] [INFO] Начало повторной отправки из очереди | Context: {"queue_size":2}
+[2026-03-12 17:50:07] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 17:50:07] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 17:50:07] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":673.66,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 17:50:07] [WARNING] Элемент удален из очереди после максимального количества попыток | Context: {"index":0,"attempts":10}
+[2026-03-12 17:50:08] [WARNING] Ошибка ответа от API | Context: {"response_code":403,"response_body":"{\"message\":\"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing\"}"}
+[2026-03-12 17:50:08] [WARNING] Попытка отправки не удалась | Context: {"attempt":1,"max_retries":"3","retry_delay":"60","error_message":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 17:50:08] [ERROR] Все попытки отправки исчерпаны | Context: {"total_attempts":1,"execution_time_ms":488.26,"final_error":"Requests exhausted. Buy additional requests at http:\/\/api.jsonbin.io\/pricing","response_code":403}
+[2026-03-12 17:50:08] [WARNING] Элемент удален из очереди после максимального количества попыток | Context: {"index":1,"attempts":10}
+[2026-03-12 17:50:08] [INFO] Очередь неудачных отправок очищена
+[2026-03-12 18:13:23] [INFO] Начало сбора данных
+[2026-03-12 19:09:09] [INFO] Начало сбора данных
+[2026-03-12 20:05:42] [INFO] Начало сбора данных
+[2026-03-12 21:13:03] [INFO] Начало сбора данных
+[2026-03-12 22:05:31] [INFO] Начало сбора данных
+[2026-03-12 23:05:13] [INFO] Начало сбора данных

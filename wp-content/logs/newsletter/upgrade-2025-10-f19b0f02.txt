@@ -1,0 +1,234 @@
+02-10-2025 14:20:56 - INFO  - 8.9.8 - 67,4 Mo/128 Mo -  > Start upgrade from 8.9.7
+02-10-2025 14:20:56 - INFO  - 8.9.8 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+02-10-2025 14:20:56 - INFO  - 8.9.8 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+02-10-2025 14:20:56 - INFO  - 8.9.8 - 72,5 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+02-10-2025 14:20:56 - INFO  - 8.9.8 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+02-10-2025 14:20:56 - INFO  - 8.9.8 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+02-10-2025 14:20:56 - INFO  - 8.9.8 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+02-10-2025 14:20:56 - INFO  - 8.9.8 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+02-10-2025 14:20:56 - INFO  - 8.9.8 - 72,4 Mo/128 Mo -  > Deleting settings backup newsletter_backup_8.8.7
+02-10-2025 14:20:56 - INFO  - 8.9.8 - 72,5 Mo/128 Mo -  > Backing up options of 8.9.7
+02-10-2025 14:20:56 - INFO  - 8.9.8 - 72,7 Mo/128 Mo -  > End
+03-10-2025 14:18:24 - INFO  - 8.9.9 - 67,4 Mo/128 Mo -  > Start upgrade from 8.9.8
+03-10-2025 14:18:24 - INFO  - 8.9.9 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+03-10-2025 14:18:24 - INFO  - 8.9.9 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+03-10-2025 14:18:24 - INFO  - 8.9.9 - 72,5 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+03-10-2025 14:18:24 - INFO  - 8.9.9 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+03-10-2025 14:18:24 - INFO  - 8.9.9 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+03-10-2025 14:18:24 - INFO  - 8.9.9 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+03-10-2025 14:18:24 - INFO  - 8.9.9 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+03-10-2025 14:18:24 - INFO  - 8.9.9 - 72,4 Mo/128 Mo -  > Deleting settings backup newsletter_backup_8.9.0
+03-10-2025 14:18:24 - INFO  - 8.9.9 - 72,5 Mo/128 Mo -  > Backing up options of 8.9.8
+03-10-2025 14:18:24 - INFO  - 8.9.9 - 72,7 Mo/128 Mo -  > End
+15-10-2025 15:41:09 - INFO  - 9.0.2 - 67,4 Mo/128 Mo -  > Start upgrade from 8.9.9
+15-10-2025 15:41:09 - INFO  - 9.0.2 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+15-10-2025 15:41:09 - INFO  - 9.0.2 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+15-10-2025 15:41:09 - INFO  - 9.0.2 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+15-10-2025 15:41:09 - INFO  - 9.0.2 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+15-10-2025 15:41:09 - INFO  - 9.0.2 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+15-10-2025 15:41:09 - INFO  - 9.0.2 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+15-10-2025 15:41:09 - INFO  - 9.0.2 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+15-10-2025 15:41:09 - INFO  - 9.0.2 - 72,4 Mo/128 Mo -  > Deleting settings backup newsletter_backup_8.9.1
+15-10-2025 15:41:09 - INFO  - 9.0.2 - 72,4 Mo/128 Mo -  > Backing up options of 8.9.9
+15-10-2025 15:41:09 - INFO  - 9.0.2 - 72,6 Mo/128 Mo -  > End
+17-10-2025 14:20:55 - INFO  - 9.0.4 - 67,5 Mo/128 Mo -  > Start upgrade from 9.0.2
+17-10-2025 14:20:55 - INFO  - 9.0.4 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+17-10-2025 14:20:55 - INFO  - 9.0.4 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+17-10-2025 14:20:55 - INFO  - 9.0.4 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+17-10-2025 14:20:55 - INFO  - 9.0.4 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+17-10-2025 14:20:55 - INFO  - 9.0.4 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+17-10-2025 14:20:55 - INFO  - 9.0.4 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+17-10-2025 14:20:55 - INFO  - 9.0.4 - 72,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+17-10-2025 14:20:55 - INFO  - 9.0.4 - 72,4 Mo/128 Mo -  > Deleting settings backup newsletter_backup_8.9.2
+17-10-2025 14:20:55 - INFO  - 9.0.4 - 72,4 Mo/128 Mo -  > Backing up options of 9.0.2
+17-10-2025 14:20:55 - INFO  - 9.0.4 - 72,7 Mo/128 Mo -  > End
+21-10-2025 14:24:09 - INFO  - 9.0.5 - 69,1 Mo/128 Mo -  > Start upgrade from 9.0.4
+21-10-2025 14:24:09 - INFO  - 9.0.5 - 72,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+21-10-2025 14:24:09 - INFO  - 9.0.5 - 72,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+21-10-2025 14:24:09 - INFO  - 9.0.5 - 72,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+21-10-2025 14:24:09 - INFO  - 9.0.5 - 72,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+21-10-2025 14:24:09 - INFO  - 9.0.5 - 72,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+21-10-2025 14:24:09 - INFO  - 9.0.5 - 72,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+21-10-2025 14:24:09 - INFO  - 9.0.5 - 72,9 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+21-10-2025 14:24:09 - INFO  - 9.0.5 - 72,9 Mo/128 Mo -  > Deleting settings backup newsletter_backup_8.9.3
+21-10-2025 14:24:09 - INFO  - 9.0.5 - 72,9 Mo/128 Mo -  > Backing up options of 9.0.4
+21-10-2025 14:24:09 - INFO  - 9.0.5 - 73,2 Mo/128 Mo -  > End
+31-10-2025 14:39:41 - INFO  - 9.0.7 - 69,2 Mo/128 Mo -  > Start upgrade from 9.0.5
+31-10-2025 14:39:41 - INFO  - 9.0.7 - 73,2 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+31-10-2025 14:39:41 - INFO  - 9.0.7 - 73,2 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+31-10-2025 14:39:41 - INFO  - 9.0.7 - 73,2 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+31-10-2025 14:39:41 - INFO  - 9.0.7 - 73,2 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+31-10-2025 14:39:41 - INFO  - 9.0.7 - 73,2 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+31-10-2025 14:39:41 - INFO  - 9.0.7 - 73,2 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+31-10-2025 14:39:41 - INFO  - 9.0.7 - 73,2 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+31-10-2025 14:39:41 - INFO  - 9.0.7 - 73,2 Mo/128 Mo -  > Deleting settings backup newsletter_backup_8.9.4
+31-10-2025 14:39:41 - INFO  - 9.0.7 - 73,2 Mo/128 Mo -  > Backing up options of 9.0.5
+31-10-2025 14:39:41 - INFO  - 9.0.7 - 73,4 Mo/128 Mo -  > End

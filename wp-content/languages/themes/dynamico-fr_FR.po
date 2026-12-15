@@ -1,0 +1,743 @@
+# Translation of Themes - Dynamico in French (France)
+# This file is distributed under the same license as the Themes - Dynamico package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-05-25 18:20:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.0-alpha.3\n"
+"Language: fr\n"
+"Project-Id-Version: Themes - Dynamico\n"
+
+#. Description of the theme
+#, gp-priority: high
+msgid "A responsive, multipurpose Blogging and Magazine WordPress theme with bold colors and fonts. It comes with a featured content area, various blog layouts and extensive post settings. Dynamico is the successor of the popular Dynamic News theme."
+msgstr "Un thème WordPress de blog et magazine responsive, polyvalent et doté de couleurs fraîches et de belles polices. Il est doté d’une zone de contenu mis en avant, de diverses mises en page de blog et de réglages d’articles étendus. Dynamico est le successeur du populaire thème Dynamic News."
+
+#: header.php:28
+msgid "Skip to content"
+msgstr "Aller au contenu"
+
+#: inc/customizer/customizer.php:44
+msgid "Background"
+msgstr "Arrière-plan"
+
+#: inc/customizer/sections/theme-info-settings.php:49
+msgid "Install our free Magazine Blocks to create a magazine-styled homepage in the Editor with just a few clicks."
+msgstr "Installez nos blocs magazine gratuits pour créer en quelques clics une page d’accueil de style magazine dans l’éditeur."
+
+#: inc/customizer/sections/theme-info-settings.php:48
+msgid "Magazine Blocks"
+msgstr "Blocs magazine"
+
+#: inc/customizer/sections/footer-settings.php:59
+msgid "Display credit link on footer line"
+msgstr "Afficher le lien des crédits dans la ligne du pied de page"
+
+#: inc/customizer/sections/footer-settings.php:36
+msgid "Footer Text"
+msgstr "Texte du pied de page"
+
+#: inc/customizer/sections/footer-settings.php:19
+msgid "Footer Settings"
+msgstr "Réglages du pied de page"
+
+#: inc/customizer/sections/post-settings.php:264
+msgid "Display previous/next post navigation"
+msgstr "Afficher la navigation d’article précédent/suivant"
+
+#: inc/customizer/sections/post-settings.php:232
+msgid "Display tags"
+msgstr "Afficher les étiquettes"
+
+#: inc/customizer/sections/post-settings.php:216
+msgid "Single Post Footer"
+msgstr "Pied de page d’article unique"
+
+#: inc/customizer/sections/post-settings.php:189
+msgid "Single Post Image"
+msgstr "Image d’article unique"
+
+#: inc/customizer/sections/post-settings.php:175
+msgid "Featured image below title"
+msgstr "Image mise en avant en dessous du titre"
+
+#: inc/customizer/sections/post-settings.php:174
+msgid "Featured image above title"
+msgstr "Image mise en avant au-dessus du titre"
+
+#: inc/customizer/sections/post-settings.php:168
+msgid "Single Post Layout"
+msgstr "Mise en page d’article unique"
+
+#: inc/customizer/sections/post-settings.php:104
+msgid "Post Details on single posts"
+msgstr "Détails de l’article sur les articles uniques"
+
+#: inc/customizer/sections/post-settings.php:94
+#: inc/customizer/sections/post-settings.php:248
+msgid "Display categories"
+msgstr " Afficher les catégories "
+
+#: inc/customizer/sections/post-settings.php:78
+#: inc/customizer/sections/post-settings.php:152
+msgid "Display comments"
+msgstr "Afficher les commentaires"
+
+#: inc/customizer/sections/post-settings.php:62
+#: inc/customizer/sections/post-settings.php:136
+msgid "Display author"
+msgstr "Afficher l’auteur ou l’autrice"
+
+#: inc/customizer/sections/post-settings.php:46
+#: inc/customizer/sections/post-settings.php:120
+msgid "Display date"
+msgstr "Afficher la date"
+
+#: inc/customizer/sections/post-settings.php:30
+msgid "Post Details on blog and archives"
+msgstr "Détails de l’article sur le blog et les archives"
+
+#: inc/customizer/sections/post-settings.php:19
+msgid "Post Settings"
+msgstr "Réglages d’article"
+
+#: inc/customizer/sections/blog-settings.php:171
+msgid "Number of Posts"
+msgstr "Nombre d’articles"
+
+#: inc/customizer/sections/blog-settings.php:155
+msgid "Read More Link"
+msgstr "Lien lire la suite"
+
+#: inc/customizer/sections/blog-settings.php:121
+msgid "Excerpt More Text"
+msgstr "Texte lire la suite d’extrait"
+
+#: inc/customizer/sections/blog-settings.php:105
+msgid "Excerpt Length"
+msgstr "Longueur de l’extrait"
+
+#: inc/customizer/sections/blog-settings.php:92
+msgid "Post excerpt"
+msgstr "Extrait d’article"
+
+#: inc/customizer/sections/blog-settings.php:91
+msgid "Full post"
+msgstr "Article entier"
+
+#: inc/customizer/sections/blog-settings.php:85
+msgid "Blog Content"
+msgstr "Contenu du blog"
+
+#: inc/customizer/sections/blog-settings.php:72
+#: inc/customizer/sections/post-settings.php:176
+msgid "Hide Image"
+msgstr "Masquer l’image"
+
+#: inc/customizer/sections/blog-settings.php:71
+#: inc/customizer/sections/post-settings.php:198
+msgid "Flexible Height"
+msgstr "Hauteur flexible"
+
+#: inc/customizer/sections/blog-settings.php:70
+msgid "Portrait (3:4)"
+msgstr "Portrait (3:4)"
+
+#: inc/customizer/sections/blog-settings.php:69
+msgid "Square (1:1)"
+msgstr "Carré (1:1)"
+
+#: inc/customizer/sections/blog-settings.php:68
+#: inc/customizer/sections/post-settings.php:197
+msgid "Classic (4:3)"
+msgstr "Classique (4:3)"
+
+#: inc/customizer/sections/blog-settings.php:67
+#: inc/customizer/sections/post-settings.php:196
+msgid "Landscape (16:9)"
+msgstr "Paysage (16:9)"
+
+#: inc/customizer/sections/blog-settings.php:66
+#: inc/customizer/sections/post-settings.php:195
+msgid "Ultra Wide (3:1)"
+msgstr "Ultra large (3:1)"
+
+#: inc/customizer/sections/blog-settings.php:60
+msgid "Blog Image"
+msgstr "Image de blog"
+
+#: inc/customizer/sections/blog-settings.php:47
+msgid "Three Column Grid"
+msgstr "Grille sur trois colonnes"
+
+#: inc/customizer/sections/blog-settings.php:46
+msgid "Two Column Grid"
+msgstr "Grille sur deux colonnes"
+
+#: inc/customizer/sections/blog-settings.php:45
+msgid "Vertical List (alternative)"
+msgstr "Liste verticale (alternative)"
+
+#: inc/customizer/sections/blog-settings.php:44
+msgid "Vertical List"
+msgstr "Liste verticale"
+
+#: inc/customizer/sections/blog-settings.php:43
+msgid "Horizontal List (alternative)"
+msgstr "Liste horizontale (alternative)"
+
+#: inc/customizer/sections/blog-settings.php:42
+msgid "Horizontal List"
+msgstr "Liste horizontale"
+
+#: inc/customizer/sections/blog-settings.php:36
+msgid "Blog Layout"
+msgstr "Mise en page du blog"
+
+#: inc/customizer/sections/blog-settings.php:19
+msgid "Blog Settings"
+msgstr "Réglages de blog"
+
+#: inc/customizer/sections/website-settings.php:82
+msgid "Display Tagline"
+msgstr "Afficher le slogan"
+
+#: inc/customizer/sections/website-settings.php:66
+msgid "Display Site Title"
+msgstr "Afficher le titre du site"
+
+#: inc/customizer/sections/website-settings.php:50
+msgid "Scale down logo image for retina displays"
+msgstr "Réduire l’image de logo pour l’affichage retina"
+
+#: inc/customizer/sections/website-settings.php:34
+msgid "Retina Logo"
+msgstr "Logo Retina"
+
+#: inc/customizer/sections/layout-settings.php:86
+msgid "Display shadows on content boxes"
+msgstr "Afficher les ombres sur les boîtes de contenu"
+
+#: inc/customizer/sections/layout-settings.php:70
+msgid "Box Shadows"
+msgstr "Ombres de boîte"
+
+#: inc/customizer/sections/layout-settings.php:63
+msgid "Right Sidebar"
+msgstr "Colonne latérale droite"
+
+#: inc/customizer/sections/layout-settings.php:62
+msgid "Left Sidebar"
+msgstr "Colonne latérale gauche"
+
+#: inc/customizer/sections/layout-settings.php:56
+msgid "Sidebar Position"
+msgstr "Position de la colonne"
+
+#: inc/customizer/sections/layout-settings.php:43
+msgid "Wide Layout"
+msgstr "Mise en page large"
+
+#: inc/customizer/sections/layout-settings.php:42
+msgid "Centered Layout"
+msgstr "Mise en page centrée"
+
+#: inc/customizer/sections/layout-settings.php:36
+msgid "Theme Layout"
+msgstr "Mise en page du thème"
+
+#: inc/customizer/sections/layout-settings.php:19
+msgid "Layout Settings"
+msgstr "Réglages de mise en page"
+
+#: inc/customizer/sections/featured-posts-settings.php:85
+msgid "Four Posts"
+msgstr "Quatre articles"
+
+#: inc/customizer/sections/featured-posts-settings.php:84
+msgid "One Post"
+msgstr "Un article"
+
+#: inc/customizer/sections/featured-posts-settings.php:78
+msgid "Featured Posts Layout"
+msgstr "Mise en page d’articles mis en avant"
+
+#: inc/customizer/sections/featured-posts-settings.php:62
+msgid "Featured Posts Category"
+msgstr "Catégorie d’articles mis en avant"
+
+#: inc/customizer/sections/featured-posts-settings.php:45
+msgid "Show Featured Posts on blog page"
+msgstr "Afficher les articles mis en avant sur la page du blog"
+
+#: inc/customizer/sections/featured-posts-settings.php:30
+msgid "Display Featured Posts"
+msgstr "Afficher les articles mis en avant"
+
+#: inc/customizer/sections/featured-posts-settings.php:19
+msgid "Featured Posts"
+msgstr "Articles mis en avant"
+
+#: inc/customizer/default-options.php:63
+msgid "Read more"
+msgstr "Lire la suite"
+
+#: inc/customizer/controls/links-control.php:46
+msgid "https://themezee.com/changelogs/?action=themezee-changelog&type=theme&slug=dynamico/"
+msgstr "https://themezee.com/changelogs/?action=themezee-changelog&type=theme&slug=dynamico/"
+
+#: inc/customizer/controls/category-dropdown-control.php:31
+msgid "All Categories"
+msgstr "Toutes les catégories"
+
+#: inc/customizer/controls/plugin-control.php:33
+msgid "Install Plugin"
+msgstr "Installer l’extension"
+
+#: inc/theme-info.php:155
+msgctxt "If you like this theme, rate it"
+msgid "rate it"
+msgstr "notez le"
+
+#: inc/theme-info.php:152
+msgid "%1$s is proudly brought to you by %2$s. If you like this theme, %3$s :)"
+msgstr "%1$s est fièrement conçu par %2$s. Si vous aimez ce thème, %3$s :)"
+
+#: inc/theme-info.php:135
+msgid "Install Plugins"
+msgstr "Installer les extensions"
+
+#: inc/theme-info.php:131
+msgid "Extend the functionality of your WordPress website with our free and easy to use plugins."
+msgstr "Augmentez les fonctionnalités de votre site WordPress avec nos extensions gratuites faciles à utiliser."
+
+#: inc/theme-info.php:128
+msgid "Recommended Plugins"
+msgstr "Extensions recommandées"
+
+#: inc/customizer/controls/upgrade-control.php:33 inc/theme-info.php:118
+msgid "Learn more about %s Pro"
+msgstr "En savoir plus sur %s Pro"
+
+#: inc/customizer/controls/upgrade-control.php:32 inc/theme-info.php:117
+msgid "https://themezee.com/addons/dynamico-pro/"
+msgstr "https://themezee.com/addons/dynamico-pro/"
+
+#: inc/customizer/controls/upgrade-control.php:28 inc/theme-info.php:114
+msgid "Purchase the %s Pro Add-on to get additional features and advanced customization options."
+msgstr "Achetez le module %s Pro pour obtenir des fonctionnalités supplémentaires et des options avancées de personnalisation."
+
+#: inc/customizer/controls/upgrade-control.php:25 inc/theme-info.php:111
+msgid "Pro Version Add-on"
+msgstr "Module version Pro"
+
+#: inc/theme-info.php:104
+msgid "Get more features"
+msgstr "Obtenir plus de fonctionnalités"
+
+#: inc/theme-info.php:84
+msgid "Customize Theme"
+msgstr "Personnaliser le thème"
+
+#: inc/customizer/customizer.php:39 inc/theme-info.php:78
+msgid "Theme Options"
+msgstr "Options du thème"
+
+#: inc/theme-info.php:72
+msgid "View %s's documentation"
+msgstr "Voir la documentation de %s"
+
+#: inc/theme-info.php:58
+msgid "Getting started with %s"
+msgstr "Démarrer avec %s"
+
+#: inc/customizer/controls/links-control.php:53 inc/theme-info.php:51
+#: inc/theme-info.php:155
+msgid "Rate this theme"
+msgstr "Noter ce thème"
+
+#: inc/customizer/controls/links-control.php:52 inc/theme-info.php:51
+#: inc/theme-info.php:155
+msgid "https://wordpress.org/support/theme/dynamico/reviews/"
+msgstr "https://wordpress.org/support/theme/dynamico/reviews/"
+
+#: inc/customizer/controls/links-control.php:47 inc/theme-info.php:50
+msgid "Theme Changelog"
+msgstr "Journal des modifications"
+
+#: inc/theme-info.php:50
+msgid "https://themezee.com/changelogs/?action=themezee-changelog&type=theme&slug=dynamico"
+msgstr "https://themezee.com/changelogs/?action=themezee-changelog&type=theme&slug=dynamico"
+
+#: inc/customizer/controls/links-control.php:41 inc/theme-info.php:49
+#: inc/theme-info.php:65
+msgid "Theme Documentation"
+msgstr "Documentation du thème"
+
+#: inc/customizer/controls/links-control.php:40 inc/theme-info.php:49
+#: inc/theme-info.php:71
+msgid "https://themezee.com/docs/dynamico-documentation/"
+msgstr "https://themezee.com/docs/dynamico-documentation/"
+
+#: inc/customizer/controls/links-control.php:35 inc/theme-info.php:48
+msgid "Theme Demo"
+msgstr "Démo du thème"
+
+#: inc/customizer/controls/links-control.php:29 inc/theme-info.php:47
+msgid "Theme Page"
+msgstr "Page du thème"
+
+#: inc/customizer/controls/links-control.php:25 inc/theme-info.php:46
+msgid "Theme Links"
+msgstr "Lien du thème"
+
+#: inc/customizer/sections/theme-info-settings.php:19 inc/theme-info.php:20
+msgid "Theme Info"
+msgstr "Info du thème"
+
+#: inc/theme-info.php:19 inc/theme-info.php:40
+msgid "Welcome to %1$s %2$s"
+msgstr "Bienvenue dans %1$s %2$s"
+
+#. translators: Theme Name and Link to ThemeZee.
+#: inc/template-tags.php:446
+msgid "WordPress Theme: %1$s by %2$s."
+msgstr "Thème WordPress : %1$s par %2$s."
+
+#: inc/template-tags.php:410
+msgctxt "pagination"
+msgid "Next Posts"
+msgstr "Articles suivants"
+
+#: inc/template-tags.php:409
+msgctxt "pagination"
+msgid "Previous Posts"
+msgstr "Articles précédents"
+
+#: inc/template-tags.php:375
+msgctxt "post navigation"
+msgid "Next Post"
+msgstr "Article suivant"
+
+#: inc/template-tags.php:374
+msgctxt "post navigation"
+msgid "Previous Post"
+msgstr "Article précédent"
+
+#: inc/template-tags.php:335
+msgid "Tagged with"
+msgstr "Étiqueté avec"
+
+#: inc/template-tags.php:299
+msgid "% comments"
+msgstr "% commentaires"
+
+#: inc/template-tags.php:298
+msgid "1 comment"
+msgstr "1 commentaire"
+
+#: inc/template-tags.php:297
+msgid "No comments"
+msgstr "Aucun commentaire"
+
+#. translators: post author link.
+#: inc/template-tags.php:272
+msgid "View all posts by %s"
+msgstr "Afficher tous les articles par %s"
+
+#. translators: Search Results title.
+#: inc/template-tags.php:120
+msgid "Search Results for: %s"
+msgstr "Résultats de recherche pour : %s "
+
+#: inc/gutenberg.php:163
+msgid "Projects"
+msgstr "Projects"
+
+#: inc/gutenberg.php:157
+msgid "About"
+msgstr "À propos de"
+
+#: inc/gutenberg.php:151
+msgid "Services"
+msgstr "Services"
+
+#: inc/gutenberg.php:145
+msgid "Portfolio"
+msgstr "Portfolio"
+
+#: inc/gutenberg.php:120
+msgctxt "block font size"
+msgid "Huge"
+msgstr "Énorme"
+
+#: inc/gutenberg.php:115
+msgctxt "block font size"
+msgid "Extra Large"
+msgstr "Très grand"
+
+#: inc/gutenberg.php:110
+msgctxt "block font size"
+msgid "Large"
+msgstr "Grande"
+
+#: inc/gutenberg.php:105
+msgctxt "block font size"
+msgid "Medium"
+msgstr "Moyenne"
+
+#: inc/gutenberg.php:100
+msgctxt "block font size"
+msgid "Small"
+msgstr "Petite"
+
+#: inc/gutenberg.php:91
+msgctxt "block color"
+msgid "Black"
+msgstr "Noir"
+
+#: inc/gutenberg.php:86
+msgctxt "block color"
+msgid "Dark Gray"
+msgstr "Gris foncé"
+
+#: inc/gutenberg.php:81
+msgctxt "block color"
+msgid "Gray"
+msgstr "Gris"
+
+#: inc/gutenberg.php:76
+msgctxt "block color"
+msgid "Light Gray"
+msgstr "Gris clair"
+
+#: inc/gutenberg.php:71
+msgctxt "block color"
+msgid "White"
+msgstr "Blanc"
+
+#: inc/gutenberg.php:66
+msgctxt "block color"
+msgid "Highlight"
+msgstr "Mettre en évidence"
+
+#: inc/gutenberg.php:61
+msgctxt "block color"
+msgid "Accent"
+msgstr "Contraste"
+
+#: inc/gutenberg.php:56
+msgctxt "block color"
+msgid "Contrast"
+msgstr "Contraste"
+
+#: inc/gutenberg.php:51
+msgctxt "block color"
+msgid "Tertiary"
+msgstr "Tertiaire"
+
+#: inc/gutenberg.php:46
+msgctxt "block color"
+msgid "Secondary"
+msgstr "Secondaire"
+
+#: inc/gutenberg.php:41
+msgctxt "block color"
+msgid "Primary"
+msgstr "Principal"
+
+#: comments.php:58
+msgid "Comments are closed."
+msgstr "Les commentaires sont fermés."
+
+#. translators: Comment Count
+#: comments.php:36
+msgid "%s comments"
+msgstr "(%s commentaires)"
+
+#: comments.php:33
+msgid "One comment"
+msgstr "Un commentaire"
+
+#: 404.php:22
+msgid "It looks like nothing was found at this location. Maybe try a search or one of the links below?"
+msgstr "Apparemment, rien n’a été trouvé à cette adresse. Peut-être devriez vous essayer une recherche ou suivre un des liens ci-dessous ?"
+
+#: 404.php:17
+msgid "404: Page not found"
+msgstr "404 : Page non trouvée"
+
+#: functions.php:234
+msgid "Dynamico Portrait (3:4)"
+msgstr "Portrait Dynamico (3:4)"
+
+#: functions.php:233
+msgid "Dynamico Square (1:1)"
+msgstr "Dynamico carré (1:1)"
+
+#: functions.php:232
+msgid "Dynamico Classic (4:3)"
+msgstr "Dynamico classique (4:3)"
+
+#: functions.php:231
+msgid "Dynamico Landscape (16:9)"
+msgstr "Paysage Dynamico (16:9)"
+
+#: functions.php:230
+msgid "Dynamico Ultra Wide (3:1)"
+msgstr "Dynamico ultra large (3:1)"
+
+#: functions.php:229
+msgid "Post Thumbnail"
+msgstr "Miniature de publication"
+
+#: functions.php:214
+msgctxt "widget area description"
+msgid "Appears in the bottom footer line."
+msgstr "Apparaît dans la ligne en bas du pied de page."
+
+#: functions.php:212
+msgid "Footer Copyright"
+msgstr "Copyright de pied de page"
+
+#: functions.php:203
+msgid "Appears on header area. You can add a search or an ad widget here."
+msgstr "Apparaît dans la zone d’en-tête. Vous pouvez utiliser ici un widget de recherche ou de publicité."
+
+#: functions.php:201
+msgid "Header"
+msgstr "En-tête"
+
+#: functions.php:192
+msgctxt "widget area description"
+msgid "Appears on blog pages and single posts."
+msgstr "Apparaît sur les pages du blog et les articles uniques."
+
+#: functions.php:190
+msgid "Sidebar"
+msgstr "Colonne latérale"
+
+#: functions.php:127 inc/addons.php:138 inc/addons.php:139
+msgid "Collapse child menu"
+msgstr "Fermer le sous-menu"
+
+#: functions.php:126 inc/addons.php:138 inc/addons.php:139
+msgid "Expand child menu"
+msgstr "Ouvrir le sous-menu"
+
+#: functions.php:52
+msgid "Social Icons (Header)"
+msgstr "Icônes sociales (en-tête)"
+
+#: functions.php:51
+msgid "Main Navigation"
+msgstr "Navigation principale"
+
+#. Template Name of the theme
+msgid "Sidebar Right"
+msgstr "Colonne latérale de droite"
+
+#. Template Name of the theme
+msgid "Sidebar Right / No Title"
+msgstr "Colonne latérale de droite / Pas de titre"
+
+#. Template Name of the theme
+msgid "Full-width Layout"
+msgstr "Mise en page en pleine largeur"
+
+#. Template Name of the theme
+msgid "No Page Title"
+msgstr "Aucun titre de page"
+
+#. Template Name of the theme
+msgid "Sidebar Left"
+msgstr "Colonne latérale de gauche"
+
+#. Template Name of the theme
+msgid "No Sidebar"
+msgstr "Aucune colonne"
+
+#. Template Name of the theme
+msgid "Sidebar Left / No Title"
+msgstr "Colonne latérale de gauche / Pas de titre"
+
+#. Template Name of the theme
+msgid "Full-width / No Title"
+msgstr "Pleine largeur / Aucun titre"
+
+#: searchform.php:21
+msgctxt "submit button"
+msgid "Search"
+msgstr "Recherche"
+
+#: searchform.php:15
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr "Recherche&hellip;"
+
+#: searchform.php:13 searchform.php:17
+msgctxt "label"
+msgid "Search for:"
+msgstr "Recherche pour :"
+
+#: template-parts/header/site-navigation.php:26
+msgid "Primary Menu"
+msgstr "Menu principal"
+
+#: template-parts/header/site-navigation.php:21
+msgid "Menu"
+msgstr "Menu"
+
+#: template-parts/page/content-none.php:34
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Il semblerait que nous ne soyons pas en mesure de trouver votre contenu. Essayez en lançant une recherche."
+
+#: template-parts/page/content-none.php:29
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Désolé, mais rien ne correspond à vos critères de recherche. Veuillez réessayer avec d’autres mots-clés."
+
+#: template-parts/page/content-none.php:25
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "Prêt·e à publier votre premier article ? <a href=\"%1$s\">Lancez-vous ici</a>."
+
+#: template-parts/page/content-none.php:16
+msgid "Nothing Found"
+msgstr "Rien n’a été trouvé"
+
+#. Theme Name of the theme
+#. translators: Theme Name and Link to ThemeZee.
+#: inc/gutenberg.php:141 inc/template-tags.php:447
+msgid "Dynamico"
+msgstr "Dynamico"
+
+#: inc/back-compat.php:42 inc/back-compat.php:52 inc/back-compat.php:65
+msgid "%1$s requires at least WordPress version %2$s. You are running version %3$s. Please upgrade and try again."
+msgstr "%1$s ne fonctionne qu’à partir de WordPress %2$s. Vous utilisez la version %3$s. Veuillez mettre à niveau et réessayer."
+
+#: inc/theme-info.php:81
+msgid "%s makes use of the Customizer for all theme settings. Click on \"Customize Theme\" to open the Customizer now."
+msgstr "%s utilise l’outil de personnalisation pour tous les réglages du thème. Cliquez sur « Personnaliser le thème » pour ouvrir la personnalisation."
+
+#: inc/theme-info.php:68
+msgid "Need help to set up and configure this theme? We got you covered! Check out the extensive theme documentation on our website."
+msgstr "Besoin d’aide pour installer et configurer ce thème ? Nous sommes avec vous ! Découvrez la documentation complète du thème sur notre site."
+
+#. Author URI of the theme
+#: inc/theme-info.php:154
+#, gp-priority: low
+msgid "https://themezee.com/"
+msgstr "https://themezee.com/"
+
+#. Author of the theme
+#, gp-priority: low
+msgid "ThemeZee"
+msgstr "ThemeZee"
+
+#. Theme URI of the theme
+#: inc/customizer/controls/links-control.php:28 inc/theme-info.php:47
+#, gp-priority: low
+msgid "https://themezee.com/themes/dynamico/"
+msgstr "https://themezee.com/themes/dynamico/"

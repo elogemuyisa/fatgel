@@ -1,0 +1,71 @@
+03-12-2025 17:41:14 - INFO  - 9.0.9 - 7,0 Mo/128 Mo -  > Start upgrade from 9.0.8
+03-12-2025 17:41:14 - INFO  - 9.0.9 - 7,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+03-12-2025 17:41:14 - INFO  - 9.0.9 - 7,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+03-12-2025 17:41:15 - INFO  - 9.0.9 - 7,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+03-12-2025 17:41:15 - INFO  - 9.0.9 - 7,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+03-12-2025 17:41:15 - INFO  - 9.0.9 - 7,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+03-12-2025 17:41:15 - INFO  - 9.0.9 - 7,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+03-12-2025 17:41:15 - INFO  - 9.0.9 - 7,4 Mo/128 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+03-12-2025 17:41:15 - INFO  - 9.0.9 - 7,4 Mo/128 Mo -  > Deleting settings backup newsletter_backup_8.9.8
+03-12-2025 17:41:15 - INFO  - 9.0.9 - 7,4 Mo/128 Mo -  > Backing up options of 9.0.8
+03-12-2025 17:41:15 - INFO  - 9.0.9 - 7,6 Mo/128 Mo -  > End
+10-12-2025 14:33:44 - INFO  - 9.1.0 - 14,0 Mo/128 Mo -  > Start upgrade from 9.0.9
+10-12-2025 14:33:44 - INFO  - 9.1.0 - 14,5 Mo/128 Mo -  > Array
+(
+)
+
+10-12-2025 14:33:44 - INFO  - 9.1.0 - 14,5 Mo/128 Mo -  > Array
+(
+)
+
+10-12-2025 14:33:44 - INFO  - 9.1.0 - 14,5 Mo/128 Mo -  > Array
+(
+)
+
+10-12-2025 14:33:44 - INFO  - 9.1.0 - 14,5 Mo/128 Mo -  > Array
+(
+)
+
+10-12-2025 14:33:44 - INFO  - 9.1.0 - 14,5 Mo/128 Mo -  > Array
+(
+)
+
+10-12-2025 14:33:44 - INFO  - 9.1.0 - 14,5 Mo/128 Mo -  > Array
+(
+)
+
+10-12-2025 14:33:44 - INFO  - 9.1.0 - 14,5 Mo/128 Mo -  > Array
+(
+)
+
+10-12-2025 14:33:44 - INFO  - 9.1.0 - 14,5 Mo/128 Mo -  > Deleting settings backup newsletter_backup_8.9.9
+10-12-2025 14:33:44 - INFO  - 9.1.0 - 14,5 Mo/128 Mo -  > Backing up options of 9.0.9
+10-12-2025 14:33:44 - INFO  - 9.1.0 - 14,7 Mo/128 Mo -  > End

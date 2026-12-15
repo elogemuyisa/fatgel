@@ -1,0 +1,2 @@
+25-09-2024 02:34:17 - ERROR - 8.3.2 - 46,5 Mo/256 Mo - [cron] > cURL error 7: Couldn't connect to server (http_request_failed) - 
+28-09-2024 02:55:46 - ERROR - 8.3.2 - 46,5 Mo/256 Mo - [cron] > cURL error 7: Couldn't connect to server (http_request_failed) - 

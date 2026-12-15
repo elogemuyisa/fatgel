@@ -1,0 +1,9 @@
+02-09-2023 14:48:52 - ERROR - 7.7.0 - 44,0 Mo/256 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+06-09-2023 02:19:06 - ERROR - 7.7.0 - 44,0 Mo/256 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+09-09-2023 03:08:33 - ERROR - 7.7.0 - 44,0 Mo/256 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+12-09-2023 15:15:11 - ERROR - 7.7.0 - 44,0 Mo/256 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+16-09-2023 02:53:55 - ERROR - 7.7.0 - 44,0 Mo/256 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+19-09-2023 14:19:14 - ERROR - 7.7.0 - 44,0 Mo/256 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+22-09-2023 17:10:59 - ERROR - 7.7.0 - 44,0 Mo/256 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+26-09-2023 02:34:38 - ERROR - 7.7.0 - 44,0 Mo/256 Mo - [cron] > cURL error 7:  (http_request_failed) - 
+29-09-2023 03:31:58 - ERROR - 7.7.0 - 44,0 Mo/256 Mo - [cron] > cURL error 7:  (http_request_failed) - 

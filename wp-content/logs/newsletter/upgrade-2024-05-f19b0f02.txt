@@ -1,0 +1,40 @@
+07-05-2024 05:55:09 - INFO  - 8.3.2 - 38,2 Mo/128 Mo - admin > Start upgrade from 7.0.0
+07-05-2024 05:55:09 - INFO  - 8.3.2 - 42,1 Mo/128 Mo - admin > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+07-05-2024 05:55:09 - INFO  - 8.3.2 - 42,1 Mo/128 Mo - admin > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+07-05-2024 05:55:09 - INFO  - 8.3.2 - 42,1 Mo/128 Mo - admin > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+    [wp_newsletter.source] => Added column wp_newsletter.source
+)
+
+07-05-2024 05:55:09 - INFO  - 8.3.2 - 42,1 Mo/128 Mo - admin > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+07-05-2024 05:55:09 - INFO  - 8.3.2 - 42,1 Mo/128 Mo - admin > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+07-05-2024 05:55:09 - INFO  - 8.3.2 - 42,1 Mo/128 Mo - admin > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+07-05-2024 05:55:09 - INFO  - 8.3.2 - 42,1 Mo/128 Mo - admin > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+07-05-2024 05:55:09 - INFO  - 8.3.2 - 42,1 Mo/128 Mo - admin > Backing up options of 7.0.0
+07-05-2024 05:55:09 - INFO  - 8.3.2 - 42,2 Mo/128 Mo - admin > Migration to 7.8.0
+07-05-2024 05:55:09 - INFO  - 8.3.2 - 42,3 Mo/128 Mo - admin > End
